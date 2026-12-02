@@ -1,0 +1,12 @@
+[package]
+name = "techomato-migration"
+description = "Read-only Tally discovery and XML parsing into a canonical import model."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+techomato-engine = { path = "../engine" }
+serde.workspace = true
+quick-xml.workspace = true
+rust_decimal.workspace = true

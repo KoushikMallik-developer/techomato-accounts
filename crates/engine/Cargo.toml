@@ -1,0 +1,10 @@
+[package]
+name = "techomato-engine"
+description = "Pure accounting domain: money, voucher balancing, GST, financial statements. No I/O."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+serde.workspace = true
+rust_decimal.workspace = true

@@ -1,0 +1,22 @@
+[package]
+name = "techomato-store"
+description = "Per-company SQLite persistence, posting, reports, backup/restore and import."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+techomato-engine = { path = "../engine" }
+techomato-migration = { path = "../migration" }
+serde.workspace = true
+serde_json.workspace = true
+sqlx.workspace = true
+chrono.workspace = true
+thiserror.workspace = true
+argon2 = "0.5"
+# Enables OsRng for salts.
+password-hash = { version = "0.5", features = ["getrandom"] }
+
+[dev-dependencies]
+tokio.workspace = true
+tempfile.workspace = true

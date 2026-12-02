@@ -1,0 +1,29 @@
+[package]
+name = "techomato-accounts"
+description = "Techomato Accounts desktop shell (Tauri). Thin command layer over techomato-store."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "techomato_desktop"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+base64 = "0.22"
+techomato-engine = { path = "../../../crates/engine" }
+techomato-store = { path = "../../../crates/store" }
+techomato-migration = { path = "../../../crates/migration" }
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde.workspace = true
+serde_json.workspace = true
+tokio = { version = "1", features = ["sync"] }
+chrono.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39"
+windows = "0.62"
